@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Model weights (optional - uncomment if you want to exclude large files)
+# *.h5
+# *.weights.h5
+# *.ckpt
+# *.pb
+
+# Audio files (optional - uncomment if you want to exclude test files)
+# *.wav
+# *.mp3
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
